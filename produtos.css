@@ -1,0 +1,385 @@
+/* === PALETA DE CORES WRONG CAKE === */
+:root {
+    --caramelo: #A67438;
+    --dourado: #CD9F53;
+    --marrom-cafe: #2C1206;
+    --creme: #F6EDDE;
+    --areia: #E9C472;
+    --chocolate: #482917;
+    --terracota: #744727;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, var(--creme), var(--areia));
+    color: var(--marrom-cafe);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+header {
+    background: linear-gradient(135deg, var(--marrom-cafe), var(--chocolate), var(--terracota));
+    color: var(--creme);
+    text-align: center;
+    padding: 30px 20px;
+    box-shadow: 0 4px 12px rgba(44, 18, 6, 0.25);
+}
+
+.cabecalho {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 12px;
+}
+
+.logo {
+    width: 70px;
+    height: auto;
+    border-radius: 50%;
+    padding: 5px;
+    background: var(--creme);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    object-fit: contain;
+}
+
+header h1 {
+    font-size: 32px;
+    letter-spacing: 1px;
+    color: var(--areia);
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.frase-destaque {
+    font-size: 18px;
+    font-style: italic;
+    margin-bottom: 8px;
+    color: var(--creme);
+}
+
+.info {
+    font-size: 15px;
+    opacity: 0.95;
+    color: var(--areia);
+}
+
+.conteudo {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.conteudo h2 {
+    text-align: center;
+    font-size: 28px;
+    color: var(--marrom-cafe);
+    margin-bottom: 35px;
+    text-shadow: 1px 1px 2px rgba(44, 18, 6, 0.1);
+}
+
+.grade-produtos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.card-produto {
+    background: var(--creme);
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(44, 18, 6, 0.15);
+    text-align: center;
+    transition: transform 0.2s ease;
+    border: 2px solid var(--dourado);
+}
+
+.card-produto:hover {
+    transform: translateY(-5px);
+}
+
+.card-produto img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.card-produto h3 {
+    font-size: 20px;
+    color: var(--marrom-cafe);
+    margin-bottom: 10px;
+}
+
+.card-produto p {
+    font-size: 14px;
+    color: var(--chocolate);
+    margin-bottom: 15px;
+}
+
+.tamanho-opcoes {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.tamanho-opcoes label {
+    cursor: pointer;
+    color: var(--chocolate);
+}
+
+.quantidade {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 15px;
+}
+
+.quantidade button {
+    width: 36px;
+    height: 36px;
+    border: none;
+    background: var(--dourado);
+    color: var(--creme);
+    font-size: 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.quantidade button:hover {
+    background: var(--caramelo);
+}
+
+.qtd-input {
+    width: 50px;
+    height: 36px;
+    text-align: center;
+    border: 1px solid var(--dourado);
+    background: #ffffff;
+    color: var(--marrom-cafe);
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.btn-mais10 {
+    background: var(--caramelo) !important;
+    width: 55px !important;
+    font-size: 13px !important;
+}
+
+.btn-mais10:hover {
+    background: var(--terracota) !important;
+}
+
+.botoes {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.btn-adicionar {
+    background-color: var(--caramelo);
+    color: var(--creme);
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-adicionar:hover {
+    background-color: var(--terracota);
+}
+
+.btn-comprar {
+    background-color: var(--marrom-cafe);
+    color: var(--areia);
+    border: 1px solid var(--dourado);
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-comprar:hover {
+    background-color: var(--chocolate);
+}
+
+footer {
+    background: linear-gradient(135deg, var(--marrom-cafe), var(--chocolate));
+    color: var(--creme);
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+/* === BOTÃO FLUTUANTE E MODAL DO CARRINHO === */
+.btn-carrinho-flutuante {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: var(--marrom-cafe);
+    color: var(--creme);
+    border: 2px solid var(--dourado);
+    padding: 15px 22px;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(44, 18, 6, 0.4);
+    cursor: pointer;
+    z-index: 1000;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.btn-carrinho-flutuante:hover {
+    background-color: var(--chocolate);
+    transform: scale(1.05);
+}
+
+.btn-carrinho-flutuante span {
+    color: var(--areia);
+}
+
+.modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(44, 18, 6, 0.75);
+    z-index: 2000;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-conteudo {
+    background-color: var(--creme);
+    color: var(--marrom-cafe);
+    padding: 25px;
+    border-radius: 14px;
+    width: 90%;
+    max-width: 400px;
+    border: 2px solid var(--caramelo);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    position: relative;
+}
+
+.btn-fechar-modal {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: var(--terracota);
+    font-weight: bold;
+}
+
+.modal-titulo {
+    color: var(--marrom-cafe);
+    margin-bottom: 15px;
+    border-bottom: 2px solid var(--areia);
+    padding-bottom: 8px;
+}
+
+.lista-itens-carrinho {
+    list-style: none;
+    padding: 0 0 10px 0;
+    margin-bottom: 15px;
+    max-height: 200px;
+    overflow-y: auto;
+    border-bottom: 1px solid var(--dourado);
+    color: var(--chocolate);
+}
+
+.item-carrinho {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.btn-remover-item {
+    color: var(--terracota);
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.total-pedido {
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--marrom-cafe);
+    margin-bottom: 15px;
+}
+
+.total-pedido span {
+    color: var(--terracota);
+}
+
+.label-pagamento {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    color: var(--chocolate);
+}
+
+.select-pagamento {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid var(--caramelo);
+    background-color: #ffffff;
+    color: var(--marrom-cafe);
+    margin-bottom: 15px;
+}
+
+.acoes-modal {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-limpar {
+    flex: 1;
+    background-color: var(--areia);
+    color: var(--marrom-cafe);
+    font-weight: bold;
+    border: 1px solid var(--caramelo);
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-finalizar {
+    flex: 2;
+    background-color: var(--caramelo);
+    color: var(--creme);
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-finalizar:hover {
+    background-color: var(--terracota);
+}
